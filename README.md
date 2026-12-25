@@ -63,7 +63,7 @@ streamlit run app.py
 | `06_train_quality_lm.py` | символьна мовна модель на БРУК (запускати, доки не завершить навчання) | ~8 хв |
 | `07_aspects_search.py` | аспекти, звіт по закладах, пошуковий індекс | ~1 хв |
 | `08_make_report.py` | `reports/REPORT.md` і графіки | секунди |
-| `09_compare_fasttext.py` | порівняння FastText і Word2Vec (власне доповнення) | ~6 хв |
+| `09_compare_fasttext.py` | порівняння FastText і Word2Vec (власне доповнення) | ~17 хв |
 Тести: `pytest -q`.
 
 ## Структура
