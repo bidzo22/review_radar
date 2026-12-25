@@ -1,0 +1,14 @@
+# Перевірено на Python 3.12 з цими версіями
+nltk==3.10.3
+gensim==4.4.0
+scikit-learn==1.8.0
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.8
+torch==2.14.0
+pymorphy3==2.0.6
+pymorphy3-dicts-uk==2.4.1.1.1663094765
+joblib==1.5.3
+streamlit==1.63.0
+pytest==9.1.1

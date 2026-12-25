@@ -1,0 +1,6 @@
+data/
+models/neural_runs/
+models/w2v_bruk.model
+models/search_index.pkl
+__pycache__/
+.venv/
